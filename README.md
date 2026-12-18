@@ -2,9 +2,11 @@
 
 Personal .NET **console Worker** that runs on a PC or Mac while the machine is awake. It talks to the same Azure SQL database as [home-dashboard](https://github.com/john-watt-com/home-dashboard). Not a Windows Service for v1; sleep means no work until you wake the machine.
 
+**Resume:** [docs/backlog.md](docs/backlog.md). That file is the source of truth for what is built, what is next, and which decisions are still open.
+
 ## F-001 (current)
 
-Stand up the Worker with config and a periodic **SQL health check**. See [docs/features/F-001-worker-sql-health.md](docs/features/F-001-worker-sql-health.md). Feature template: [docs/features/_TEMPLATE.md](docs/features/_TEMPLATE.md).
+Stand up the Worker with config and a periodic **SQL health check**. See [docs/features/F-001-worker-sql-health.md](docs/features/F-001-worker-sql-health.md). Feature template: [docs/features/_TEMPLATE.md](docs/features/_TEMPLATE.md). The code is in the repo. Acceptance is still unverified; see the backlog.
 
 ## Requirements
 
@@ -46,9 +48,10 @@ Do not commit `.env` or real passwords.
 src/HomeOrchestrator.Worker/   # host + SQL health + loop
 src/HomeOrchestrator.Core/     # options + interfaces
 db/schema.sql                  # optional OrchestratorHeartbeat
+docs/backlog.md                # Living work list
 docs/features/                 # Feature docs (11-field template)
 ```
 
 ## Next
 
-**F-002:** Classify Gmail and store important signals (depends on F-001).
+See [docs/backlog.md](docs/backlog.md). Verify F-001 first. Then lock the F-002 decisions and write that feature doc. F-002, as currently named: Classify Gmail and store important signals. It depends on F-001.

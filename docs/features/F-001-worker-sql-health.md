@@ -41,7 +41,7 @@ Console host, not Windows Service; no work while machine sleeps; no UI; no Watch
 - [ ] Worker log shows successful SQL check on an interval
 - [ ] Stopping the process is clean (Ctrl+C)
 - [ ] Config/secrets are not committed
-- [ ] This Feature doc lives under `docs/features/`
+- [x] This Feature doc lives under `docs/features/`
 
 ## Out of scope
 
